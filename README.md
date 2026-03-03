@@ -6,7 +6,7 @@ iOS Engineer | Swift | Architecture | Go | Vue.js
 
 ## 🚀 About Me
 
-- 🔧 专注 iOS开发 架构设计 | 项目组件化
+- 🔧 专注 iOS开发 架构设计 | 组件化 
 
 ---
 
